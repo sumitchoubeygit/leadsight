@@ -1,0 +1,5 @@
+{
+  "name": "SalesPulse AI Dashboard",
+  "description": "A comprehensive sales performance dashboard analyzing skill gaps, attendance, and funnel metrics using Gemini AI for insights.",
+  "requestFramePermissions": []
+}
